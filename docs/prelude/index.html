@@ -163,6 +163,54 @@
       padding-bottom: 1rem;
       margin-top: auto;
     }
+
+    @media (orientation: landscape) and (max-height: 600px) {
+      .content-wrapper {
+        box-sizing: border-box;
+        min-height: 0;
+        padding: 0.9rem 1.5rem 0.4rem;
+        overflow-y: auto;
+      }
+
+      .note-cluster {
+        margin-bottom: 0.35rem;
+      }
+
+      .note {
+        font-size: 1.1rem;
+      }
+
+      .title {
+        font-size: 1.9rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .content {
+        font-size: 0.95rem;
+        line-height: 1.45;
+        margin-bottom: 0.5rem;
+      }
+
+      .content p {
+        margin: 0;
+      }
+
+      .signature {
+        margin-top: 0.4rem;
+        margin-bottom: 0.6rem;
+      }
+
+      .home-link {
+        margin-top: 0.4rem;
+        margin-bottom: 0.4rem;
+        padding: 0.35rem 0.9rem;
+        font-size: 0.9rem;
+      }
+
+      .license {
+        padding-bottom: 0.5rem;
+      }
+    }
   </style>
 </head>
 
