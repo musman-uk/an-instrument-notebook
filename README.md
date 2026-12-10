@@ -32,9 +32,13 @@ A simplified view of how the website is being developed:
 | Automate     | `.github/workflows/`   | Workflow triggers the build and code snapshot upon manual dispatch |
 | Deploy       | `docs/`                | Static HTML output used for GitHub Pages deployment   |
 
+---
+
 ## Status
 
-Version `1.0.0` – Published
+Version: `1.0.0` – Published  
+
+Release Date: 2<sup>nd</sup> April 2026
 
 ---
 
